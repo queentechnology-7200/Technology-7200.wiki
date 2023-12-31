@@ -12,6 +12,19 @@ Follow me on
 <br>
 </br>
 <a href="https://www.facebook.com/technology.queen.7200/">Visit Facebook</a>
+<br>
+</br>
+<a href="https://technologyqueen3604.blogspot.com/?m=1">Visit Blogger</a>
+<br>
+</br>
+<a href="https://www.instagram.com/technologyqueen7200/a">Visit Instagram</a>
+<br>
+</br>
+<a href="https://www.youtube.com/@user-technology_queen">Visit YouTube</a>
+<br>
+</br>
+<a href="mailto:technologyqueen7200@gmail.com">Email Me</a>
+
 
 
    

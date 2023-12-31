@@ -17,7 +17,7 @@ Follow me on
 <a href="https://technologyqueen3604.blogspot.com/?m=1">Visit Blogger</a>
 <br>
 </br>
-<a href="https://www.instagram.com/technologyqueen7200/a">Visit Instagram</a>
+<a href="https://www.instagram.com/technologyqueen7200/">Visit Instagram</a>
 <br>
 </br>
 <a href="https://www.youtube.com/@user-technology_queen">Visit YouTube</a>

@@ -9,8 +9,11 @@ My achievements:
 I have been pursuing my passion for technology since I got accepted into a prestigious program in April 2021. I excelled in my studies and was named student of the quarter for Computer and Network Systems in April 2022. I also joined the National Honors Society that same month and was officially accepted in May 2022. I graduated from SRTC with honors in May 2023, majoring in Computer and Network Systems. I have been sharing my knowledge and enthusiasm for technology through various social media platforms, such as Instagram, Facebook, and YouTube. I created a website to showcase my projects and skills in July 2023. My YouTube channel, which I started in April 2023, has reached 4,000 views in total as of October 2023. I am proud of my accomplishments and eager to learn more about technology.
 
 Follow me on
-<button>Facebook</button>
-<a href=https://www.facebook.com/technology.queen.7200//a>
+<br>
+</br>
+<a href="https://www.facebook.com/technology.queen.7200/">Visit Facebook</a>
+
+
    
  
 

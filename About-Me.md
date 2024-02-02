@@ -3,8 +3,11 @@ My name is Faith Morin and growing up presented unique challenges for me. I was 
 Recently, I graduated from Massabesic High School and Sanford High School and Regional Technical Center's two-year course in the Information and Network Systems program, finishing with honors cords. Building on my foundation, I am now pursuing studies to become a front-end web designer. I aspire to leverage my skills to help people in the future with their technology needs, including creating and decorating QR codes, developing websites, and more.
 
 My achievements:
+<br>
+</br>
 ![my proudest moments p1](https://github.com/queentechnology-7200/Technology-7200/assets/155257266/ab7ecff0-1c72-437b-9dc4-a7ca291a1311)
 
+![my proudest moments p2](https://github.com/queentechnology-7200/Technology-7200/assets/155257266/4c13cada-2b0c-46ff-9f4d-0989de8864c3)
 
 
 

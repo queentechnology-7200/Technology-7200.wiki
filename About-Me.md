@@ -12,9 +12,7 @@ My achievements:
 
 
 
-
-
-I have been sharing my knowledge and enthusiasm for technology through various social media platforms, such as Instagram, Facebook, and YouTube.  My YouTube channel, which I started in April 2023, has reached 10,000 views in total as of January 31,2024. I am proud of my accomplishments and eager to learn more about technology.
+I have been sharing my knowledge and enthusiasm for technology through various social media platforms, such as Instagram, Facebook, Blogger and YouTube.  My YouTube channel, which I started in April 2023, has reached 10,000 views in total as of January 31,2024. I am proud of my accomplishments and eager to learn more about technology.
 
 Follow me on
 <br>

@@ -10,7 +10,7 @@ My achievements:
 ![my proudest moments p2](https://github.com/queentechnology-7200/Technology-7200/assets/155257266/4c13cada-2b0c-46ff-9f4d-0989de8864c3)
 
 
-![my proudestest moment p3](https://github.com/queentechnology-7200/Technology-7200/assets/155257266/5906e8c5-469f-42dc-80ec-526c701b3443)
+![my proudest moment p3](https://github.com/queentechnology-7200/Technology-7200/assets/155257266/1b88fcdd-176b-400b-a0df-162a2e667c40)
 
 
 I have been sharing my knowledge and enthusiasm for technology through various social media platforms, such as Instagram, Facebook, Blogger and YouTube.  My YouTube channel, which I started in April 2023, has reached 10,000 views in total as of January 31,2024. I am proud of my accomplishments and eager to learn more about technology.

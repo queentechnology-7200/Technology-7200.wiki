@@ -1,6 +1,6 @@
 My name is Faith Morin and growing up presented unique challenges for me. I was born with autism and severe social anxiety disorder, which made life more challenging. Nevertheless, I persevered, and my struggles ultimately shaped me into the person I am today. My affinity for technology began early on, receiving my first phone at the age of nine. In sixth grade, I began honing my writing skills and crafting scripts for books and Episode authors. However, it wasn't until later that I realized that these skills would prove essential in my journey towards becoming an IT professional.
 
-Recently, I graduated from Massabesic High School and Sanford High School and Regional Technical Center's two-year course in the Information and Network Systems program, finishing with honors cords. Building on my foundation, I am now pursuing studies to become a front-end web designer. I aspire to leverage my skills to help people in the future with their technology needs, including creating and decorating QR codes, developing websites, and more.
+Recently, I graduated from Massabesic High School and Sanford High School and Regional Technical Center's two-year course in the Information and Network Systems program, finishing with honors cords. Building on my foundation, I aspire to leverage my skills to help people in the future with their technology needs, including creating and decorating QR codes, developing websites, and more.
 
 My achievements:
 <br>

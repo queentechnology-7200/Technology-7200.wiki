@@ -95,16 +95,60 @@ A liability release form is used when there is a potential risk of injury, damag
 </br>
 
 A liability release form should be used before the activity or service begins, and it should contain the following information:
+
+<br>
+</br>
+
 * The names and signatures of the releasor and the releasee
+
+<br>
+</br>
+
 * The date and location of the activity or service
+
+<br>
+</br>
+
 * The description and scope of the activity or service
+
+<br>
+</br>
+
 * The risks and hazards involved in the activity or service
+
+<br>
+</br>
+
 * The acknowledgment and acceptance of the risks and hazards by the releasor
+
+<br>
+</br>
+
 * The waiver and release of liability by the releasor
+
+<br>
+</br>
+
 * The indemnification and hold harmless clause by the releasor
+
+<br>
+</br>
+
 * The disclaimer and limitation of liability by the releasee
+
+<br>
+</br>
+
 * The governing law and jurisdiction clause
+
+<br>
+</br>
+
 * Data Backup
+
+<br>
+</br>
+
 * Data backup is the process of copying and storing the data on the computer to another location or device, such as an external hard drive, a cloud service, or a flash drive.
 
 
@@ -144,12 +188,12 @@ The LED light may not work when the computer is working normally due to:
 * Disabled or corrupted disk driver
 * Malfunctioning or incompatible disk drive
 
-
-To fix this problem, the technician can:
-
 <br>
 </br>
 
+
+To fix this problem, the technician can:
+<br>
 * Check and secure the cable connections
 * Replace the LED light with a new one
 * Update, reinstall, or roll back the disk driver

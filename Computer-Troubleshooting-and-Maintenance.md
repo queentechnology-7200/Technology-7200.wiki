@@ -1,5 +1,3 @@
-Notes on Computer Troubleshooting and Maintenance
-
 **CPU Fan**
 
 <br>
@@ -56,7 +54,7 @@ The six steps of the problem-solving process are:
 <br>
 </br>
 
-1.Identify the problem
+1. Identify the problem
 
 <br>
 </br>

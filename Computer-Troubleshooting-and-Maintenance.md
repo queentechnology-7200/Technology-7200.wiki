@@ -52,14 +52,40 @@ Event Viewer can help troubleshoot and diagnose problems by providing details su
 **Problem-Solving Process**
 The problem-solving process is a series of steps that technicians follow to identify, analyze, and resolve computer problems.
 The six steps of the problem-solving process are:
+
 <br>
 </br>
+
 1.Identify the problem
+
+<br>
+</br>
+
 2. Establish a theory of probable cause
+
+<br>
+</br>
+
 3. Test the theory to determine the cause
+
+<br>
+</br>
+
 4. Establish a plan of action to resolve the problem and implement the solution
+
+<br>
+</br>
+
 5. Verify full system functionality and, if applicable, implement preventive measures
+
+<br>
+</br>
+
 6. Document the findings, actions, and outcomes
+
+<br>
+</br>
+
 The step where the technician can demonstrate to the customer how the solution corrected the problem is step five, which is to verify full system functionality and, if applicable, implement preventive measures.
 
 

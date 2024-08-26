@@ -3,4 +3,4 @@
 
 Contact me 
 
-Get in touch with me via [Email](technologyqueen7200@gmail.com) or [Messager](https://www.facebook.com/technology.queen.7200) just click the link to connect.
+Get in touch with me via [Email](technologyqueen7200@gmail.com) or [Messager](https://www.facebook.com/technology.queen.7200) 
